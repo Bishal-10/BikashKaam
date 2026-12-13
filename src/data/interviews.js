@@ -1,0 +1,26 @@
+export const INITIAL_INTERVIEWS = [
+  {
+    id: 'int-1',
+    jobTitle: 'React Developer',
+    company: 'Summit Pixel Labs',
+    candidateName: 'Aarav Shrestha (Demo)',
+    date: '2026-12-16',
+    time: '11:00 AM NPT',
+    mode: 'Video Call (Demo Link)',
+    interviewer: 'Nabin Karki (Engineering Lead - Demo)',
+    status: 'Scheduled',
+    notes: 'Be ready to walk through one React component you built recently.',
+  },
+  {
+    id: 'int-2',
+    jobTitle: 'Graphic Designer',
+    company: 'Creative Peak Studio',
+    candidateName: 'Aarav Shrestha (Demo)',
+    date: '2026-12-19',
+    time: '3:00 PM NPT',
+    mode: 'In-person · Jhamsikhel, Lalitpur',
+    interviewer: 'Mina Lama (Creative Director - Demo)',
+    status: 'Pending Confirmation',
+    notes: 'Bring 3–4 sample social or brand layouts on your laptop or PDF.',
+  },
+];

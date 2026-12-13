@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 190" fill="none">
+  <!-- Subtle Temple Arch & Sun Backdrop -->
+  <circle cx="280" cy="54" r="30" fill="#E0113F" />
+  <circle cx="280" cy="54" r="38" stroke="#E0113F" stroke-opacity="0.22" stroke-width="2" stroke-dasharray="5 4" />
+  <!-- Sun rays -->
+  <path d="M280 9V17M248 22L254 28M312 22L306 28M235 54H243M317 54H325" stroke="#E0113F" stroke-width="2.4" stroke-linecap="round" />
+
+  <!-- Stylized Nepali Pennant Accent on Left Peak -->
+  <path d="M214 55L228 62L218 67L229 74H214V55Z" fill="#E0113F" />
+  <line x1="214" y1="53" x2="214" y2="82" stroke="#102B57" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Everest-inspired Himalayan Range -->
+  <path d="M126 108L182 54L214 82L258 34L296 76L334 45L388 108H126Z" fill="#0B234A" />
+  <path d="M156 108L214 52L252 92L292 42L346 108H156Z" fill="#102B57" />
+  <path d="M258 34L274 52L263 49L255 56L245 50L258 34Z" fill="#FFFFFF" />
+  <path d="M334 45L348 61L338 59L331 64L324 58L334 45Z" fill="#FFFFFF" />
+  <path d="M182 54L194 66L185 64L179 69L173 64L182 54Z" fill="#EAF1FC" />
+
+  <!-- Traditional Pagoda-inspired Roof Ridge & Ribbon Curves -->
+  <path d="M98 112C178 96 382 96 462 112" stroke="#102B57" stroke-width="3" stroke-linecap="round" />
+  <path d="M116 119C196 104 364 104 444 119" stroke="#E0113F" stroke-width="3.5" stroke-linecap="round" />
+
+  <!-- Main Wordmark -->
+  <text x="280" y="158" text-anchor="middle" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="800" font-size="54" letter-spacing="-1.4">
+    <tspan fill="#102B57">Bikash</tspan><tspan fill="#E0113F">Kaam</tspan>
+  </text>
+
+  <!-- Bilingual Tagline -->
+  <text x="280" y="182" text-anchor="middle" font-family="'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="14.5" fill="#475569" letter-spacing="0.4">
+    विकासकाम  •  SKILLS  •  OPPORTUNITIES  •  GROWTH
+  </text>
+</svg>
